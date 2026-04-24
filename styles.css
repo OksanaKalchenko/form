@@ -1,0 +1,265 @@
+*,
+*::before,
+*::after {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.page {
+  background-color: #e3f2e8;
+  font-family: "Karla", sans-serif;
+  color: #2b4246;
+  max-width: 1440px;
+}
+
+.success-message {
+  position: absolute;
+  width: 450px;
+  height: 105px;
+  background-color: #2b4349;
+  border-radius: 10px;
+  top: 25px;
+  left: calc(50% - 450px / 2);
+  padding: 25px;
+  display: none;
+}
+
+.success-message_active {
+  display: block;
+}
+
+.success-message__container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row-container {
+  display: flex;
+  gap: 8px;
+}
+
+.success-message__title {
+  color: #fff;
+  font-weight: 700;
+}
+
+.success-message__text {
+  color: #dcdcdc;
+  font-size: 14px;
+}
+
+.wrapper {
+  margin: 130px 0;
+}
+
+.container {
+  max-width: 665px;
+  background-color: #fff;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form__title {
+  font-weight: 700;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.form__item {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.form__label,
+.query__title {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.input {
+  border: 1px solid #a9a9a9;
+  border-radius: 10px;
+  width: 100%;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.form__input {
+  padding: 0 25px;
+  height: 50px;
+}
+
+.query__item {
+  display: flex;
+  align-items: center;
+  border: 1px solid #a9a9a9;
+  border-radius: 10px;
+  width: 100%;
+  padding: 0 25px;
+  height: 50px;
+}
+
+.query__input {
+  display: none;
+}
+
+.query__label {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.query__label::before {
+  content: "";
+  flex: 0 0 20px;
+  height: 20px;
+  background-color: #fff;
+  border: 1.5px solid #dcdcdc;
+  border-radius: 50%;
+  margin-inline-end: 10px;
+}
+
+.query__label::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #0d7d64;
+  border-radius: 50%;
+  left: 5px;
+  top: 5px;
+  transform: scale(0);
+}
+
+.query__input:checked + .query__label::after {
+  transform: scale(1);
+}
+
+.query__input:checked + .query__label::before {
+  border: 1.5px solid #0d7d64;
+}
+
+.textarea {
+  padding: 25px;
+  resize: none;
+}
+
+.checkbox__input {
+  display: none;
+}
+
+.checkbox__label {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.checkbox__label::before {
+  content: "";
+  flex: 0 0 17px;
+  height: 17px;
+  border: 1.5px solid #a9a9a9;
+  border-radius: 2px;
+  margin-inline-end: 15px;
+}
+
+.checkbox__label::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 9px;
+  left: 6px;
+  bottom: 6px;
+  border-bottom: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg) scale(0);
+}
+
+.checkbox__input:checked + .checkbox__label::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.checkbox__input:checked + .checkbox__label::before {
+  border: 1.5px solid #0d7d64;
+  background-color: #0d7d64;
+}
+
+.form__btn {
+  width: 100%;
+  height: 60px;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  color: #fff;
+  background-color: #0d7d64;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.accent {
+  color: #0d7d64;
+  white-space: nowrap;
+}
+
+.input__error {
+  border: 1px solid #dd4c4c !important;
+}
+
+.form__input-error {
+  display: none;
+}
+
+.form__input-error_active {
+  display: block;
+  font-family: inherit;
+  font-size: inherit;
+  color: #dd4c4c;
+}
+
+.query__item:has(input[type="radio"]:checked) {
+  background-color: #e3f2e8;
+  border: 1px solid #0d7d64;
+}
+
+.input:focus,
+.input:active,
+.input:hover {
+  outline: none;
+  border: 1px solid #0d7d64;
+}
+
+@media (width <= 375px) {
+  .success-message {
+    width: 350px;
+    left: calc(50% - 350px / 2);
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .textarea {
+    height: 240px;
+  }
+
+  .checkbox__label::after {
+    bottom: 15px;
+  }
+}

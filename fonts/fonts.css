@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Karla";
+  src: url(./Karla-Regular.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Karla";
+  src: url(./Karla-Bold.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
